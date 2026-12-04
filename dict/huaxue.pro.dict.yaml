@@ -28485,7 +28485,7 @@ sort: by_weight
 油溶性抗氧剂	yóu;dy róng;dg xìng;xu kàng;fj yǎng;qy jì;qd	10
 右上颌颊沟区	yòu;uk shàng;ba hé;ry jiá;jy gōu;dg qū;kx	10
 右上颌结节区	yòu;uk shàng;ba hé;ry jié;sk jié;ce qū;kx	10
-右上颊系带区	yòu;uk shàng;ba jiá;jy jì;px dài;cj qū;kx	10
+右上颊系带区	yòu;uk shàng;ba jiá;jy xì;px dài;cj qū;kx	10
 右室异常肌束	yòu;uk shì;bt yì;sc cháng;xj jī;oj shù;gr	10
 右手的无名指	yòu;uk shǒu;pf de;bu wú;ay míng;xk zhǐ;fo	10
 右束传导阻滞	yòu;uk shù;gr chuán;rv dǎo;sc zǔ;eq zhì;dj	10
@@ -28498,7 +28498,7 @@ sort: by_weight
 油酸单甘油酯	yóu;dy suān;yw dān;bu gān;ca yóu;dy zhǐ;yo	10
 油酸胆甾醇酯	yóu;dy suān;yw dǎn;od zāi;vt chún;yz zhǐ;yo	10
 油酸三乙醇胺	yóu;dy suān;yw sān;ae yǐ;vv chún;yz àn;on	10
-右下颊系带区	yòu;uk xià;ab jiá;jy jì;px dài;cj qū;kx	10
+右下颊系带区	yòu;uk xià;ab jiá;jy xì;px dài;cj qū;kx	10
 有效氯指示卡	yǒu;uo xiào;ww lǜ;qu zhǐ;fo shì;ex,ax kǎ;ub	10
 右心室跨壁压	yòu;uk xīn;dd shì;bt kuà;zk bì;ut yā;id	10
 右心室双出口	yòu;uk xīn;dd shì;bt shuāng;yy chū;uu kǒu;la	10
@@ -28983,7 +28983,7 @@ sort: by_weight
 左上颌结节区	zuǒ;ug shàng;ba hé;ry jié;sk jié;ce qū;kx	10
 左室辅助搏动	zuǒ;ug shì;bt fǔ;if zhù;ql bó;fc dòng;yl	10
 左室射血分数	zuǒ;ug shì;bt shè;uc xuè;pm fēn;bd shù;mw	10
-左下颊系带区	zuǒ;ug xià;ab jiá;jy jì;px dài;cj qū;kx	10
+左下颊系带区	zuǒ;ug xià;ab jiá;jy xì;px dài;cj qū;kx	10
 左心室跨壁压	zuǒ;ug xīn;dd shì;bt kuà;zk bì;ut yā;id	10
 左心室双出口	zuǒ;ug xīn;dd shì;bt shuāng;yy chū;uu kǒu;la	10
 左旋氨氯地平	zuǒ;ug xuán;fz ān;qn lǜ;qu dì;ty píng;au	10
@@ -30623,7 +30623,6 @@ sort: by_weight
 腐殖质碳酸盐土	fǔ;gr zhí;dq zhì;ib tàn;uh suān;yw yán;tm tǔ;ua	10
 伽玛刀放射外科	gā;rk mǎ;wm dāo;vp fàng;fw shè;uc wài;xb kē;hd	10
 钙调钙蛋白系统	gài;jg diào;yk gài;jg dàn;zi bái;po xì;px tǒng;sy	10
-钙调神经磷酸酶	gài;jg diào;yk shén;pu jīng;sj lín;uf suān;yw méi;ym	10
 钙二醇单加氧酶	gài;jg èr;aa chún;yz dān;bu jiā;lk yǎng;qy méi;ym	10
 盖格米勒二氏区	gài;ym gé;ak mǐ;ba lè;cl èr;aa shì;pv qū;kx	10
 钙磷脂结合蛋白	gài;jg lín;uf zhī;oo jié;sk hé;rk dàn;zi bái;po	10
@@ -30631,6 +30630,7 @@ sort: by_weight
 盖森纤维蛋白原	gài;ym sēn;aa xiān;sq wéi;sv dàn;zi bái;po yuán;ix	10
 改善胰岛素抵抗	gǎi;jw shàn;yk yí;oy dǎo;nu sù;fx dǐ;fu kàng;fj	10
 盖斯热加和定律	gài;ym sī;ct rè;fh jiā;lk hé;hk dìng;bz lǜ;ry	10
+钙调神经磷酸酶	gài;jg tiáo;yk shén;pu jīng;sj lín;uf suān;yw méi;ym	10
 改性氨基甲酸酯	gǎi;jw xìng;xu ān;qn jī;ct jiǎ;ol,tl suān;yw zhǐ;yo	10
 改性变性纤维素	gǎi;jw xìng;xu biàn;wy xìng;xu xiān;sq wéi;sv sù;fx	10
 钙依赖性调节剂	gài;jg yī;ry lài;ub xìng;xu tiáo;yk jié;ce jì;qd	10
